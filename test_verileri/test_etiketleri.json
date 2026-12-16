@@ -1,0 +1,332 @@
+{
+  "cevap_anahtari": {
+    "1": "A",
+    "2": "D",
+    "3": "C",
+    "4": "B",
+    "5": "E",
+    "6": "A",
+    "7": "C",
+    "8": "D",
+    "9": "B",
+    "10": "E"
+  },
+  "test_gorselleri": [
+    {
+      "dosya": "test_1_normal.jpg",
+      "aciklama": "Standart koyulukta kurşun kalemle doldurulmuş temiz form (hafif eğim).",
+      "isaretler": {
+        "1": [
+          [
+            "A",
+            "normal"
+          ]
+        ],
+        "2": [
+          [
+            "D",
+            "normal"
+          ]
+        ],
+        "3": [
+          [
+            "C",
+            "normal"
+          ]
+        ],
+        "4": [
+          [
+            "A",
+            "normal"
+          ]
+        ],
+        "5": [
+          [
+            "E",
+            "normal"
+          ]
+        ],
+        "6": [
+          [
+            "A",
+            "normal"
+          ]
+        ],
+        "7": [
+          [
+            "C",
+            "normal"
+          ]
+        ],
+        "8": [
+          [
+            "B",
+            "normal"
+          ]
+        ],
+        "9": [
+          [
+            "B",
+            "normal"
+          ]
+        ],
+        "10": [
+          [
+            "E",
+            "normal"
+          ]
+        ]
+      },
+      "beklenen_sonuc": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "A",
+        "5": "E",
+        "6": "A",
+        "7": "C",
+        "8": "B",
+        "9": "B",
+        "10": "E"
+      }
+    },
+    {
+      "dosya": "test_2_hafif_ve_silinmis.jpg",
+      "aciklama": "Normal, hafif (silik), silinmiş, boş ve çift işaretli soruları bir arada içeren deney formu.",
+      "isaretler": {
+        "1": [
+          [
+            "A",
+            "normal"
+          ]
+        ],
+        "2": [
+          [
+            "B",
+            "silinmis"
+          ],
+          [
+            "D",
+            "normal"
+          ]
+        ],
+        "3": [
+          [
+            "C",
+            "hafif"
+          ]
+        ],
+        "4": [
+          [
+            "B",
+            "normal"
+          ]
+        ],
+        "5": [],
+        "6": [
+          [
+            "A",
+            "hafif"
+          ]
+        ],
+        "7": [
+          [
+            "C",
+            "normal"
+          ],
+          [
+            "D",
+            "silinmis"
+          ]
+        ],
+        "8": [
+          [
+            "A",
+            "silinmis"
+          ]
+        ],
+        "9": [
+          [
+            "B",
+            "normal"
+          ],
+          [
+            "E",
+            "normal"
+          ]
+        ],
+        "10": [
+          [
+            "E",
+            "hafif"
+          ]
+        ]
+      },
+      "beklenen_sonuc": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B",
+        "5": "BOŞ",
+        "6": "A",
+        "7": "C",
+        "8": "BOŞ",
+        "9": "ÇİFT İŞARET",
+        "10": "E"
+      }
+    },
+    {
+      "dosya": "test_3_golgeli_egik.jpg",
+      "aciklama": "Belirgin çapraz gölge ve eğik çekim açısı (Otsu vs Adaptif eşikleme testi).",
+      "isaretler": {
+        "1": [
+          [
+            "A",
+            "normal"
+          ]
+        ],
+        "2": [
+          [
+            "D",
+            "hafif"
+          ]
+        ],
+        "3": [
+          [
+            "C",
+            "normal"
+          ]
+        ],
+        "4": [
+          [
+            "B",
+            "normal"
+          ]
+        ],
+        "5": [
+          [
+            "D",
+            "normal"
+          ]
+        ],
+        "6": [
+          [
+            "A",
+            "hafif"
+          ]
+        ],
+        "7": [
+          [
+            "C",
+            "normal"
+          ]
+        ],
+        "8": [
+          [
+            "D",
+            "normal"
+          ]
+        ],
+        "9": [
+          [
+            "B",
+            "normal"
+          ]
+        ],
+        "10": [
+          [
+            "E",
+            "normal"
+          ]
+        ]
+      },
+      "beklenen_sonuc": {
+        "1": "A",
+        "2": "D",
+        "3": "C",
+        "4": "B",
+        "5": "D",
+        "6": "A",
+        "7": "C",
+        "8": "D",
+        "9": "B",
+        "10": "E"
+      }
+    },
+    {
+      "dosya": "test_4_bos_ve_cift.jpg",
+      "aciklama": "Ağırlıklı boş ve çift işaretli uç durum (edge-case) testi.",
+      "isaretler": {
+        "1": [
+          [
+            "A",
+            "normal"
+          ],
+          [
+            "C",
+            "normal"
+          ]
+        ],
+        "2": [],
+        "3": [
+          [
+            "C",
+            "normal"
+          ]
+        ],
+        "4": [],
+        "5": [
+          [
+            "B",
+            "normal"
+          ],
+          [
+            "E",
+            "normal"
+          ]
+        ],
+        "6": [
+          [
+            "A",
+            "silinmis"
+          ]
+        ],
+        "7": [
+          [
+            "C",
+            "hafif"
+          ]
+        ],
+        "8": [
+          [
+            "D",
+            "normal"
+          ],
+          [
+            "E",
+            "normal"
+          ]
+        ],
+        "9": [],
+        "10": [
+          [
+            "E",
+            "normal"
+          ]
+        ]
+      },
+      "beklenen_sonuc": {
+        "1": "ÇİFT İŞARET",
+        "2": "BOŞ",
+        "3": "C",
+        "4": "BOŞ",
+        "5": "ÇİFT İŞARET",
+        "6": "BOŞ",
+        "7": "C",
+        "8": "ÇİFT İŞARET",
+        "9": "BOŞ",
+        "10": "E"
+      }
+    }
+  ]
+}
