@@ -59,7 +59,10 @@ python optik_form_projesi.py yeni_form.jpg
 
 ## Örnek Çıktılar
 
-
+<img src="eski_vs_yeni_karsilastirma.png" width="100%">
+<img src="ciktilar/gercek_4_golgeli_karsilastirma.png" width="100%">
+<img src="ciktilar/gercek_1_normal_sonuc.png" width="100%">
+<img src="ciktilar/esik_analizi.png" width="100%">
 
 
 
