@@ -50,6 +50,12 @@ Kurşun kalemle doldurulmuş optik cevap formlarının telefon fotoğrafından �
 pip install opencv-python numpy
 python optik_form_projesi.py
 ```
+## Proje Kapsamı ve Tasarım Kararları
+
+Bu proje, **tek sütunlu** (10 soruluk, A–E şıklı) standart optik formların yüksek doğrulukla okunması, hizalanması ve puanlanması üzerine odaklanmıştır.
+
+* **Çok Sütunlu Formlar (Kapsam Dışı):** İki veya daha fazla sütunlu optik formlar, bu çalışma kapsamında **bilinçli olarak kapsam dışında** bırakılmıştır. Projenin temel amacı, belirli bir şablon mimarisinde görüntü ön işleme, eşikleme, morfolojik işlemler ve doluluk oranı analizinin güvenilirliğini optimize etmektir.
+* **Genişletilebilirlik:** Kod yapısı koordinat tabanlı (`form_koordinatlari.json`) olarak modüler tasarlandığından, ilerleyen aşamalarda yeni şablon tanımları eklenerek çok sütunlu formları ve farklı soru sayılarını destekleyecek şekilde kolayca genişletilebilir.
 
 Farklı bir tek fotoğraf üzerinde çalıştırmak için:
 
