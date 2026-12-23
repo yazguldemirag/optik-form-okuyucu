@@ -262,7 +262,9 @@ def main():
         cv2.imwrite(os.path.join("ciktilar_genel", f"{ad}_genel.png"), gorsel)
         ozet = f"Puan:{puan:5.1f} D:{d} Y:{y} B:{b} C:{c}" if puan is not None else f"Cevaplar:{secimler}"
         print(f"{ad:26s} | {yontem:14s} | {len(harita):2d} soru | {ozet}")
-
+        cv2.imshow(ad, cv2.resize(gorsel, (520, 710)))
+        cv2.waitKey(0)
+    cv2.destroyAllWindows()
 if __name__ == "__main__":
     main()
 ```
